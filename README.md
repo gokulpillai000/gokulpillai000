@@ -1,15 +1,15 @@
 <div align="center">
-  <a href="https://gokulpillai000.github.io/portfolio/">
-    <img src="./assets/banners/hero-banner-bright.png" alt="Gokul Krishnan — Software Developer Fresher from Kollam, Kerala. B.Tech CSE (2022–2026), Networkz Systems Intern. Click to explore the live interactive portfolio website." width="100%" />
+  <a href="https://gokulkrishnan-lyart.vercel.app/">
+    <img src="./assets/banners/hero-banner-bright.png" alt="Gokul Krishnan — Software Developer from Kollam, Kerala. B.Tech CSE (2022–2026), Networkz Systems Intern. Click to explore the live interactive portfolio website." width="100%" />
   </a>
 
   <br />
 
-  <img src="./assets/icons/hero-tagline-anim.svg" alt="Using AI to explore challenges, designs, trends, and learn faster — team-oriented fresher focused on guided learning and self-driven growth." width="92%" />
+  <img src="./assets/icons/hero-tagline-anim.svg" alt="Building and deploying responsive web applications with React, JavaScript, HTML and CSS — using AI to explore challenges, designs, trends, and learn faster." width="92%" />
 
   <br /><br />
 
-  <a href="https://gokulpillai000.github.io/portfolio/"><img src="./assets/icons/btn-live-site.svg" alt="Open Live Interactive Portfolio" height="40" /></a>&nbsp;
+  <a href="https://gokulkrishnan-lyart.vercel.app/"><img src="./assets/icons/btn-live-site.svg" alt="Open Live Interactive Portfolio" height="40" /></a>&nbsp;
   <a href="https://www.linkedin.com/in/gokul-krishnan-1ab15a293/"><img src="./assets/icons/btn-linkedin.svg" alt="Connect on LinkedIn" height="40" /></a>&nbsp;
   <a href="#05--featured-work"><img src="./assets/icons/btn-projects.svg" alt="Jump to Featured Projects" height="40" /></a>&nbsp;
   <a href="#06--live-github-repositories--activity"><img src="./assets/icons/btn-github-live.svg" alt="Jump to Live GitHub Repos" height="40" /></a>&nbsp;
@@ -27,9 +27,10 @@
       <img src="./assets/banners/about-formal-card.jpg" alt="Gokul Krishnan wearing a maroon formal kurta" width="100%" />
     </td>
     <td width="74%" valign="top">
-      <h3>A learner who wants to build <em>with a team</em> and grow steadily.</h3>
-      <p>I'm <strong>Gokul Krishnan</strong>, living in <strong>Kollam, Kerala</strong>, and a B.Tech graduate in Computer Science &amp; Engineering from <strong>College of Engineering Perumon</strong> (<code>2022–2026</code>, <code>80%</code>).</p>
-      <p>I'm eager to work with a team under proper guidance, pair that mentorship with consistent self-learning, and gradually grow into a stronger, more independent developer.</p>
+      <h3>Software Developer building and deploying practical websites.</h3>
+      <p><strong>Gokul Krishnan</strong> is a B.Tech Computer Science and Engineering graduate from <strong>College of Engineering Perumon</strong> (<code>2022–2026</code>, <code>80%</code>), based in <strong>Kollam, Kerala</strong>, whose GitHub username is <strong><code>gokulpillai000</code></strong>.</p>
+      <p>I develop and deploy websites using <strong>React, JavaScript, HTML and CSS</strong> across tourism, digital publishing and health insurance — including <strong>KeralaCure</strong>, <strong>MunroeYathra</strong>, <strong>Old Mango Tree</strong> and <strong>Lachoos Holidays</strong>. <strong>SWaB</strong> is my academic project exploring computer vision and IoT.</p>
+      <p>Recruiters can verify publicly accessible code on GitHub or explore case studies on the <a href="https://gokulkrishnan-lyart.vercel.app/about">portfolio About page</a> and <a href="https://www.linkedin.com/in/gokul-krishnan-1ab15a293/">LinkedIn</a>.</p>
       <table>
         <tr>
           <td><strong>Degree</strong><br />B.Tech CSE · 2022–2026 · 80%</td>
@@ -37,7 +38,7 @@
         </tr>
         <tr>
           <td><strong>Location</strong><br />Kollam, Kerala</td>
-          <td><strong>Growth Goal</strong><br />Team + Guidance → Self-Learning</td>
+          <td><strong>Core Stack</strong><br />React · JavaScript · HTML · CSS</td>
         </tr>
       </table>
     </td>
@@ -99,7 +100,7 @@
 
 ## 05 · Featured Work
 
-> *A quick note on repository links: Some project repositories are private (for client or ongoing work), so you may not be able to view their source code on GitHub — hope you understand! Live websites are linked below.*
+> *A quick note on repository links: Some project repositories are private (client or ongoing work) and not publicly viewable. Recruiters can verify public repositories on GitHub and client sites via their live URLs. Case studies live on the [portfolio Projects page](https://gokulkrishnan-lyart.vercel.app/projects).*
 
 <table>
   <tr>
@@ -114,12 +115,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.lachoosholidays.com"><img src="./assets/projects/card-lachoosholidays.png" alt="Lachoos Holidays — travel and holiday website (lachoosholidays.com)" width="100%" /></a>
-      <p align="center"><a href="https://www.lachoosholidays.com"><strong>Live Website ↗</strong></a> &nbsp;·&nbsp; <em>Private repo</em></p>
+      <a href="https://lachoosholidays.com/"><img src="./assets/projects/card-lachoosholidays.png" alt="Lachoos Holidays — travel and holiday website (lachoosholidays.com)" width="100%" /></a>
+      <p align="center"><a href="https://lachoosholidays.com/"><strong>Live Website ↗</strong></a> &nbsp;·&nbsp; <a href="https://gokulkrishnan-lyart.vercel.app/projects/lachoos-holidays"><strong>Case Study ↗</strong></a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://www.keralacure.com"><img src="./assets/projects/card-keralacure.png" alt="KeralaCure — health insurance agency website (keralacure.com)" width="100%" /></a>
-      <p align="center"><a href="https://www.keralacure.com"><strong>Live Website ↗</strong></a> &nbsp;·&nbsp; <em>Private repo</em></p>
+      <p align="center"><a href="https://www.keralacure.com"><strong>Live Website ↗</strong></a> &nbsp;·&nbsp; <a href="https://gokulkrishnan-lyart.vercel.app/projects/keralacure"><strong>Case Study ↗</strong></a> &nbsp;·&nbsp; <em>Private repo</em></p>
     </td>
   </tr>
   <tr>
@@ -133,8 +134,9 @@
   <summary><strong>Project notes &amp; credits</strong></summary>
   <br />
   <ul>
+    <li><strong>MunroeYathra:</strong> Collaborative public repository with contributions from <code>aaron-mdaniel</code> and <code>gokulpillai000</code>.</li>
     <li><strong>Old Mango Tree:</strong> Platform founded by Akhil U Krishnan and Amala Thomas.</li>
-    <li><strong>SWaB — Smart Waste Bin:</strong> Prototype photos and demo video link will be added once ready.</li>
+    <li><strong>SWaB — Smart Waste Bin:</strong> Academic project (not a commercial product) — photos and demo video link will be added once ready.</li>
   </ul>
 </details>
 
@@ -143,13 +145,12 @@
 ## 06 · Live GitHub Repositories &amp; Activity
 
 <!-- GITHUB-LIVE:START -->
-> **Auto-synced via GitHub Actions** — Public repos: **`11`** · External/collab repos: **`0`** · Followers: **`0`** · *Last synced: `2026-12-28 10:20 UTC`*
+> **Auto-synced via GitHub Actions** — Public repos: **`10`** · External/collab repos: **`0`** · Followers: **`0`** · *Verified against GitHub API: `2026-12-28`*
 
 | Repository | Language | Stars | Last Push | Links |
 | --- | --- | :---: | :---: | --- |
+| **[Gokul.Krishnan](https://github.com/gokulpillai000/Gokul.Krishnan)** | `JavaScript` | 0 | `2026-12-28` | [Repo](https://github.com/gokulpillai000/Gokul.Krishnan) · [Live](https://gokulkrishnan-lyart.vercel.app/) |
 | **[gokulpillai000](https://github.com/gokulpillai000/gokulpillai000)** | `—` | 0 | `2026-12-28` | [Repo](https://github.com/gokulpillai000/gokulpillai000) |
-| **[portfolio](https://github.com/gokulpillai000/portfolio)** | `HTML` | 0 | `2026-12-28` | [Repo](https://github.com/gokulpillai000/portfolio) |
-| **[Gokul-Krishnan](https://github.com/gokulpillai000/Gokul-Krishnan)** | `JavaScript` | 0 | `2026-11-18` | [Repo](https://github.com/gokulpillai000/Gokul-Krishnan) · [Live](https://gokul-krishnan-eight.vercel.app) |
 | **[oldmangotree](https://github.com/gokulpillai000/oldmangotree)** | `TypeScript` | 0 | `2026-11-10` | [Repo](https://github.com/gokulpillai000/oldmangotree) |
 | **[oldmangotree-OLD](https://github.com/gokulpillai000/oldmangotree-OLD)** | `TypeScript` | 0 | `2026-09-25` | [Repo](https://github.com/gokulpillai000/oldmangotree-OLD) · [Live](https://gokulpillai000.github.io/oldmangotree-OLD/) |
 | **[javascript-learning](https://github.com/gokulpillai000/javascript-learning)** | `—` | 0 | `2026-09-02` | [Repo](https://github.com/gokulpillai000/javascript-learning) |
@@ -181,13 +182,13 @@
 
 <br />
 
-<a href="https://gokulpillai000.github.io/portfolio/">
-  <img src="./assets/banners/section-contact.png" alt="08 · Contact — Let's connect and build something real. Email gokulpillai000@gmail.com, LinkedIn gokul-krishnan-1ab15a293, GitHub github.com/gokulpillai000, Interactive site gokulpillai000.github.io/portfolio." width="100%" />
+<a href="https://gokulkrishnan-lyart.vercel.app/">
+  <img src="./assets/banners/section-contact.png" alt="08 · Contact — Let's connect and build something real. Email gokulpillai000@gmail.com, LinkedIn gokul-krishnan-1ab15a293, GitHub github.com/gokulpillai000, Interactive site gokulkrishnan-lyart.vercel.app." width="100%" />
 </a>
 
 <div align="center">
   <br />
-  <a href="https://gokulpillai000.github.io/portfolio/"><strong>Interactive Portfolio ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://gokulkrishnan-lyart.vercel.app/"><strong>Interactive Portfolio ↗</strong></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/gokul-krishnan-1ab15a293/"><strong>LinkedIn ↗</strong></a> &nbsp;·&nbsp;
   <a href="mailto:gokulpillai000@gmail.com"><strong>gokulpillai000@gmail.com</strong></a> &nbsp;·&nbsp;
   <a href="https://github.com/gokulpillai000"><strong>github.com/gokulpillai000</strong></a>
