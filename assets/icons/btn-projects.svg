@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="44" viewBox="0 0 136 44" role="img" aria-label="Projects">
+  <rect x="1" y="1" width="134" height="42" rx="22" fill="#0F766E"/>
+  <text x="59.0" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">Projects</text>
+  <path d="M109 16 L109 27 M104 22 L109 27 L114 22" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
