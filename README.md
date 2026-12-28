@@ -145,11 +145,11 @@
 ## 06 · Live GitHub Repositories &amp; Activity
 
 <!-- GITHUB-LIVE:START -->
-> **Auto-synced via GitHub Actions** — Public repos: **`10`** · External/collab repos: **`0`** · Followers: **`0`** · *Verified against GitHub API: `2026-12-28`*
+> **Auto-synced via GitHub Actions** — Public repos: **`10`** · External/collab repos: **`0`** · Followers: **`0`** · *Last synced: `2026-12-28 22:05 UTC`*
 
 | Repository | Language | Stars | Last Push | Links |
 | --- | --- | :---: | :---: | --- |
-| **[Gokul.Krishnan](https://github.com/gokulpillai000/Gokul.Krishnan)** | `JavaScript` | 0 | `2026-12-28` | [Repo](https://github.com/gokulpillai000/Gokul.Krishnan) · [Live](https://gokulkrishnan-lyart.vercel.app/) |
+| **[Gokul.Krishnan](https://github.com/gokulpillai000/Gokul.Krishnan)** | `HTML` | 0 | `2026-12-28` | [Repo](https://github.com/gokulpillai000/Gokul.Krishnan) · [Live](https://gokulkrishnan-lyart.vercel.app/) |
 | **[gokulpillai000](https://github.com/gokulpillai000/gokulpillai000)** | `—` | 0 | `2026-12-28` | [Repo](https://github.com/gokulpillai000/gokulpillai000) |
 | **[oldmangotree](https://github.com/gokulpillai000/oldmangotree)** | `TypeScript` | 0 | `2026-11-10` | [Repo](https://github.com/gokulpillai000/oldmangotree) |
 | **[oldmangotree-OLD](https://github.com/gokulpillai000/oldmangotree-OLD)** | `TypeScript` | 0 | `2026-09-25` | [Repo](https://github.com/gokulpillai000/oldmangotree-OLD) · [Live](https://gokulpillai000.github.io/oldmangotree-OLD/) |
@@ -159,6 +159,18 @@
 | **[MunroeYathra](https://github.com/gokulpillai000/MunroeYathra)** | `JavaScript` | 0 | `2026-07-13` | [Repo](https://github.com/gokulpillai000/MunroeYathra) |
 | **[PaperlessGov](https://github.com/gokulpillai000/PaperlessGov)** | `JavaScript` | 0 | `2026-06-25` | [Repo](https://github.com/gokulpillai000/PaperlessGov) |
 | **[Sample](https://github.com/gokulpillai000/Sample)** | `HTML` | 0 | `2023-11-16` | [Repo](https://github.com/gokulpillai000/Sample) |
+
+<details>
+<summary><strong>Recent public GitHub interactions</strong></summary>
+
+| Date | Action | Repository |
+| :---: | --- | --- |
+| `2026-12-28` | Pushed 1 commit | [gokulpillai000/Gokul.Krishnan](https://github.com/gokulpillai000/Gokul.Krishnan) |
+| `2026-12-28` | Pushed 1 commit | [gokulpillai000/Gokul.Krishnan](https://github.com/gokulpillai000/Gokul.Krishnan) |
+| `2026-12-28` | Pushed 1 commit | [gokulpillai000/Gokul.Krishnan](https://github.com/gokulpillai000/Gokul.Krishnan) |
+| `2026-12-28` | Pushed 1 commit | [gokulpillai000/Gokul.Krishnan](https://github.com/gokulpillai000/Gokul.Krishnan) |
+
+</details>
 
 *Note: Only **public** repositories and **public** collaborator activity are synced automatically. Private repositories stay private.*
 <!-- GITHUB-LIVE:END -->
