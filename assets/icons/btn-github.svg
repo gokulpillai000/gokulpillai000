@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="44" viewBox="0 0 130 44" role="img" aria-label="GitHub">
+  <rect x="1" y="1" width="128" height="42" rx="22" fill="#111827"/>
+  <text x="56.0" y="27" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#FFFFFF">GitHub</text>
+  <path d="M98 26 L108 16 M100 16 L108 16 L108 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
