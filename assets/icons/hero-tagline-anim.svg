@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="48" viewBox="0 0 900 48" role="img" aria-label="Exploring web apps, AI-assisted designs, trends, challenges, and continuous learning">
+  <defs>
+    <linearGradient id="barGrad" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F95738"/>
+      <stop offset="35%" stop-color="#F4B942"/>
+      <stop offset="70%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <style>
+      .t { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #334155; opacity: 0; }
+      .t1 { animation: cycle 12s ease-in-out infinite 0s; }
+      .t2 { animation: cycle 12s ease-in-out infinite 4s; }
+      .t3 { animation: cycle 12s ease-in-out infinite 8s; }
+      .line { stroke-dasharray: 900; stroke-dashoffset: 900; animation: draw 2.2s ease forwards; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(6px); }
+        6%, 28% { opacity: 1; transform: translateY(0); }
+        34%, 100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes draw { to { stroke-dashoffset: 0; } }
+      @media (prefers-reduced-motion: reduce) {
+        .t1 { opacity: 1 !important; animation: none !important; }
+        .t2, .t3 { opacity: 0 !important; animation: none !important; }
+        .line { stroke-dashoffset: 0 !important; animation: none !important; }
+      }
+    </style>
+  </defs>
+  <line x1="120" y1="42" x2="780" y2="42" stroke="url(#barGrad)" stroke-width="3.5" stroke-linecap="round" class="line"/>
+  <text x="450" y="26" text-anchor="middle" class="t t1">Using AI to explore challenges, designs, trends &amp; learn faster</text>
+  <text x="450" y="26" text-anchor="middle" class="t t2">Team-oriented fresher · Guided learning → Self-driven growth</text>
+  <text x="450" y="26" text-anchor="middle" class="t t3">MunroeYathra · Old Mango Tree · Lachoos Holidays · KeralaCure · SWaB</text>
+</svg>
